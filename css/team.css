@@ -1,0 +1,76 @@
+.team-inside {
+  padding-top: clamp(4rem, 6vh, 8.125rem);
+}
+.team-top {
+  text-align: center;
+}
+.team-top h2 {
+  font-weight: 550;
+  font-size: clamp(1.5rem, 4vw, 2.75rem);
+  color: #262626;
+}
+.team-top p {
+  font-size: clamp(0.7rem, 3vw, 1rem);
+  max-width: 613px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 15px;
+  color: #868fa2;
+  margin-bottom: 80px;
+}
+.team-bottom {
+  padding-bottom: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 26px;
+}
+.team-bottom_card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+.team-bottom_card-bottom h3 {
+  font-size: clamp(0.9rem, 3vw, 1.5rem);
+  color: #262626;
+  font-weight: 600;
+  text-align: center;
+}
+.team-bottom_card-bottom p {
+  text-transform: uppercase;
+  font-size: clamp(0.4rem, 3vw, 0.75rem);
+  color: #868fa2;
+  font-weight: 550;
+  text-align: center;
+}
+.team-bottom_card-top img {
+  max-width: 383px;
+  width: 100%;
+}
+@media screen and (max-width: 835px) {
+  .team-bottom_card-top img {
+    max-width: 340px;
+    width: 100%;
+  }
+  .team-inside {
+    padding: 0 30px;
+    padding-top: clamp(4rem, 6vh, 8.125rem);
+  }
+  .team-bottom {
+    gap: 26px;
+  }
+}
+@media screen and (max-width: 900px) {
+  .team-bottom {
+    gap: 36px;
+  }
+}
+@media screen and (max-width: 500px) {
+  .team-bottom_card-top img {
+    max-width: 383px;
+    width: 100%;
+  }
+}

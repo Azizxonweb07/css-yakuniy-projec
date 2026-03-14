@@ -1,0 +1,63 @@
+.cta {
+  padding-top: 100px;
+}
+.cta-inside {
+  background-color: #f21162;
+  padding: 100px 0;
+  border-radius: 10px;
+}
+.cta-inside h2 {
+  max-width: 845px;
+  width: 100%;
+  margin: 0 auto;
+  font-size: clamp(1rem, 4vw, 2.75rem);
+  line-height: 1.2;
+  font-weight: 550;
+  color: white;
+  text-align: center;
+}
+
+.cta-inside p {
+  max-width: 562px;
+  width: 100%;
+  margin: 0 auto;
+  font-size: clamp(0.5rem, 3vw, 1rem);
+  margin-top: clamp(1rem, 5vw, 1.5rem);
+  color: white;
+  text-align: center;
+}
+.cta-btn-1 {
+  max-width: 135px;
+  width: 100%;
+  background: #f21162;
+  min-height: 50px;
+  border-radius: 30px;
+  font-weight: 550;
+  text-transform: uppercase;
+  border: 1px solid white;
+  color: white;
+  padding: 16px 28px;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.cta-btn-2 {
+  max-width: 135px;
+  width: 100%;
+  background: white;
+  min-height: 50px;
+  border-radius: 30px;
+  font-weight: 550;
+  text-transform: uppercase;
+  border: 1px solid white;
+  color: black;
+  padding: 16px 28px;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+@media screen and (max-width: 500px) {
+  .cta-inside h2,
+  .cta-inside p {
+    padding: 0 20px;
+  }
+}

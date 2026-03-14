@@ -1,0 +1,89 @@
+.cpunter {
+  background-image: url(../image/cpunter.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.cpunter-inside {
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+}
+
+.cpunter-card {
+  max-width: 262px;
+  width: 100%;
+  min-height: 116px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.cpunter-card h3 {
+  font-weight: 550;
+  font-size: clamp(1.5rem, 3vw, 2.75rem);
+  color: #fff;
+}
+.cpunter-card hr {
+  width: 79px;
+  border: 3px solid #f21162;
+}
+.cpunter-card p {
+  text-transform: uppercase;
+  font-size: clamp(0.4rem, 3vw, 0.875rem);
+  color: #fff;
+  font-weight: 550;
+}
+
+@media screen and (max-width: 800px) {
+  .cpunter-inside {
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+}
+@media screen and (max-width: 500px) {
+  .cpunter-inside {
+    height: 50vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .cpunter-card {
+    max-width: 150px;
+    width: 100%;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+}
+@media screen and (max-width: 321px) {
+  .cpunter-inside {
+    height: 50vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .cpunter-card {
+    max-width: 130px;
+    width: 100%;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+}
